@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Unofficial Personal Fork:** This repository is an unofficial personal fork based on the [T3 Code](https://github.com/pingdotgg/t3code) source code (MIT licensed). It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc.
+>
+> **Branching:** `main` mirrors `upstream/main`; custom development happens on `dev`.
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
